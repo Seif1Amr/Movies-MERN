@@ -1,0 +1,7 @@
+<svg width="800" height="1200" viewBox="0 0 800 1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1200" fill="#1f1235"/>
+  <rect x="40" y="40" width="720" height="1120" rx="36" fill="#2d1b69" stroke="#e879f9" stroke-width="6"/>
+  <path d="M200 900C330 740 450 680 560 640C620 620 660 600 700 550" stroke="#fef3c7" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="270" cy="420" r="110" fill="#f472b6" fill-opacity="0.8"/>
+  <text x="120" y="1030" fill="#f8fafc" font-size="48" font-family="Segoe UI, Arial, sans-serif" font-weight="700">VELVET HORIZON</text>
+</svg>

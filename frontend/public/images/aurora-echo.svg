@@ -1,0 +1,8 @@
+<svg width="800" height="1200" viewBox="0 0 800 1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1200" fill="#07111f"/>
+  <rect x="40" y="40" width="720" height="1120" rx="36" fill="#0f172a" stroke="#f43f5e" stroke-width="6"/>
+  <path d="M140 920C260 780 340 700 440 660C560 614 640 634 680 610" stroke="#38bdf8" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="270" cy="360" r="120" fill="#f43f5e" fill-opacity="0.8"/>
+  <circle cx="560" cy="285" r="90" fill="#38bdf8" fill-opacity="0.7"/>
+  <text x="120" y="1030" fill="#f8fafc" font-size="56" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AURORA ECHO</text>
+</svg>
